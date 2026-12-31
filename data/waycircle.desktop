@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Waycircle
+GenericName=Visual Search
+Comment=Circle an area to save, read or search it
+Exec=waycircle
+Icon=waycircle
+Terminal=false
+Categories=Utility;Graphics;
+Keywords=Screenshot;Search;Lens;OCR;Text;
+StartupNotify=false

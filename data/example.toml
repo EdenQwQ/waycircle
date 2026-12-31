@@ -1,0 +1,12 @@
+# Save as ~/.config/waycircle/config.toml or pass --config data/example.toml.
+# Omitted entries keep the built-in colors.
+[colors]
+start = "#ffe49b"
+middle = "#ff976a"
+end = "#fb74aa"
+shade = "#24131f"
+surface = "#291c29"
+text = "#fff5ed"
+accent = "#ffce98"
+on_accent = "#371924"
+selection = "#ef5428"
